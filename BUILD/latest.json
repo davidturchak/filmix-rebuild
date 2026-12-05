@@ -2,7 +2,7 @@
   "versionCode": 330,
   "versionName": "0.7.5",
   "commit": "eb74f80",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.5.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/2813754d35524f091f283357e2d480175894377b/BUILD/filmix-ng-0.7.5.apk",
   "sizeBytes": 3405376,
   "sha256": "b6d86aeece92932a7635bd0c7f59de7c659fd669e301d44abc4ed02ead3f0408",
   "notes": "Поиск снова слушается пульта после голосового ввода. Если голосовой ввод с кнопки микрофона на пульте не срабатывал, курсор потом сам выскакивал из строки поиска в меню, и казалось, что пульт не работает. Теперь курсор остаётся там, куда вы его поставили.",
