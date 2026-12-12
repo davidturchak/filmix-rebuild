@@ -2,7 +2,7 @@
   "versionCode": 334,
   "versionName": "0.7.7",
   "commit": "6516fd5",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.7.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/279e1bd089f9be31b212fa188e09d4aec87b0ff2/BUILD/filmix-ng-0.7.7.apk",
   "sizeBytes": 3473620,
   "sha256": "603a13e0112d5c389f3297542414516887331c249a4b2be4ec1edaf6ea173530",
   "notes": "Исправлено: на устройствах, где вход в аккаунт Filmix ещё не выполнен, приложение показывало чужой профиль («Shamil Mirzayev»). Ошибка была на стороне сервера Filmix, приложение теперь от неё защищено: без входа оно показывает, что вы не вошли, и ничего не записывает в чужую историю просмотров. Если у вас был виден чужой профиль, войдите в свой аккаунт заново через Настройки.",
