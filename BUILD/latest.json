@@ -2,7 +2,7 @@
   "versionCode": 340,
   "versionName": "0.7.9",
   "commit": "1546656",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.9.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/b57c96f7c78942f68ecaf2c7868f55e8dde9c36c/BUILD/filmix-ng-0.7.9.apk",
   "sizeBytes": 3474316,
   "sha256": "6ec99481bb3c7e77dcaded9d6981b344d3dd7d26e18b51a8ca7d5aa8c9e3f721",
   "notes": "Фильм из вкладки «От друзей» теперь можно удалить: удерживайте OK на постере (на планшете — долгое нажатие) и подтвердите. Совет удаляется на filmix.gg, поэтому пропадёт на всех ваших устройствах.",
