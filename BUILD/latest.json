@@ -2,7 +2,7 @@
   "versionCode": 337,
   "versionName": "0.7.8",
   "commit": "5ba28ce",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.8.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/7c287bc50a458a90504a9f522c7ef2725a06ad0f/BUILD/filmix-ng-0.7.8.apk",
   "sizeBytes": 3473620,
   "sha256": "fff19337056e842cce148786d8d81875b070c3af82985e7e9f271672770b22dd",
   "notes": "Во время просмотра кнопка «Назад» сначала прячет панель управления, и фильм продолжает идти; выход к карточке — вторым нажатием.",
