@@ -2,7 +2,7 @@
   "versionCode": 348,
   "versionName": "0.7.11",
   "commit": "1f735b0",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.11.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/ce44a35076368ceffd318e91074eaa603eb09a03/BUILD/filmix-ng-0.7.11.apk",
   "sizeBytes": 3491684,
   "sha256": "3ff0e54265b0de0904e12036745d855f21db56b41cb06e5636adcabe0b201281",
   "notes": "На постерах сериалов в правом верхнем углу появился значок — сразу видно, где сериал, а где фильм.",
