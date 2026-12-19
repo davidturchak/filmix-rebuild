@@ -2,7 +2,7 @@
   "versionCode": 352,
   "versionName": "0.7.12",
   "commit": "29bb1b9",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.12.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/8b7a65a5d5e63dc07f7b707092f3778175885c56/BUILD/filmix-ng-0.7.12.apk",
   "sizeBytes": 3491684,
   "sha256": "63cf8db31ca8b6b342a2aa0e7b5095c5be50150b42a6686b1f95a90d6c648aaf",
   "notes": "Настройки на телефоне больше не выглядят «нарезанными»: значение пункта теперь стоит под названием, а не сбоку, и названия с описаниями занимают всю ширину карточки, без переносов посреди слова. На телевизоре и планшете всё как прежде.",
