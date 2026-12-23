@@ -2,7 +2,7 @@
   "versionCode": 362,
   "versionName": "0.7.14",
   "commit": "2e2a34e",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.14.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/46ab34e3eb87a4138ecdf88b1007e9bf93a1aed2/BUILD/filmix-ng-0.7.14.apk",
   "sizeBytes": 3528764,
   "sha256": "f513dd8efc025ccaa9026e5d5ce890501bf3827c310389bd5dfecf6096dc6e8b",
   "notes": "В Настройках новый переключатель «Главная: баннер»: можно убрать большую карточку новинки вверху Главной — тогда Главная сразу начинается с подборок. Включить обратно можно там же, перезапуск не нужен.",
