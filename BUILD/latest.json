@@ -2,7 +2,7 @@
   "versionCode": 366,
   "versionName": "0.7.15",
   "commit": "db0964a",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.15.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/a05f3dcc56b02aac8559b17490642eb6af49eda2/BUILD/filmix-ng-0.7.15.apk",
   "sizeBytes": 3529036,
   "sha256": "f64398fda4faa8b941ed57a2e631f9bf32a40eedc1e2536ddf58afc25120d1af",
   "notes": "Фильм из вкладки «От друзей» снова можно удалить. Filmix перестал разрешать удаление полученных сообщений, и фильм возвращался в список. Теперь в таком случае совет скрывается на этом устройстве; на других ваших устройствах его нужно удалить отдельно. Если друг посоветует фильм ещё раз, он появится снова.",
