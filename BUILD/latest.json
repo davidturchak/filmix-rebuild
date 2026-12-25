@@ -2,7 +2,7 @@
   "versionCode": 369,
   "versionName": "0.7.16",
   "commit": "3539283",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/main/BUILD/filmix-ng-0.7.16.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/filmix-rebuild/d179e103a9bc495b0b8a1c4ff7e72d9c12ce3095/BUILD/filmix-ng-0.7.16.apk",
   "sizeBytes": 3529032,
   "sha256": "c31f551e1bb7f9b106b919a7f68ef95e49f4936c493f7666c5018df07391ff55",
   "notes": "Во вкладке «В ролях» фотографии актёров теперь видны сразу. Раньше фото появлялось только после того, как вы открывали страницу актёра.",
